@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ORBI GROUP | The Asset - Interactive Experience</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-black text-white">
+
+    <header class="header">
+        <div class="logo">ORBI <span>GROUP</span></div>
+        <div class="menu-icon">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </header>
+
+    <div class="menu-overlay" id="menuOverlay">
+        <div class="menu-content">
+            <nav class="menu-links">
+                <a href="index.html" class="menu-item">The Vision</a>
+                <a href="asset.html" class="menu-item active">The Asset</a>
+            </nav>
+            <div class="menu-footer">
+                <span>BATUMI</span>
+                <span class="dot"></span>
+                <span>GEORGIA</span>
+                <span class="dot"></span>
+                <span>BLACK SEA</span>
+            </div>
+        </div>
+    </div>
+
+    <main>
+        <section class="floor-selector" id="floorSection">
+            <div class="view-container">
+                <img src="https://media.base44.com/images/public/69da77198f056ea62ca97488/b0cefda63_generated_17551c5d.png" class="view-img active" id="viewLow" alt="Low View">
+                <img src="https://media.base44.com/images/public/69da77198f056ea62ca97488/5b52850f4_generated_f98c8a2b.png" class="view-img" id="viewMid" alt="Mid View">
+                <img src="https://media.base44.com/images/public/69da77198f056ea62ca97488/a9145b8d5_generated_523fa963.png" class="view-img" id="viewHigh" alt="High View">
+                <div class="view-overlay"></div>
+            </div>
+
+            <div class="floor-info">
+                <p class="subtitle">INTERACTIVE EXPERIENCE</p>
+                <h2 class="title">CHOOSE <br><span class="blue-text">YOUR VIEW</span></h2>
+                <p class="desc">Your perspective, elevated. Drag the slider to experience the view from every floor—from the beachfront promenade to above the clouds.</p>
+                
+                <div class="floor-display">
+                    <span id="floorNumber">01</span>
+                    <div class="floor-meta">
+                        <span class="label">FLOOR</span>
+                        <span class="view-name" id="viewLabel">Beach Promenade</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="slider-wrapper">
+                <div class="slider-track" id="sliderTrack">
+                    <div class="track-line"></div>
+                    <div class="track-active" id="trackActive"></div>
+                    
+                    <div class="markers">
+                        <span style="bottom: 0%">1</span>
+                        <span style="bottom: 18%">10</span>
+                        <span style="bottom: 36%">20</span>
+                        <span style="bottom: 54%">30</span>
+                        <span style="bottom: 72%">40</span>
+                        <span style="bottom: 90%">50</span>
+                        <span style="bottom: 100%">55</span>
+                    </div>
+
+                    <div class="slider-handle" id="sliderHandle">
+                        <div class="handle-dot"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="ecosystem-grid">
+    <div class="section-header animate-on-scroll">
+        <span class="card-subtitle">YOU DON'T JUST BUY A ROOM</span>
+        <h2 class="card-title">THE 5-MINUTE <br><span class="blue-text">ECOSYSTEM</span></h2>
+    </div>
+
+    <div class="grid-container">
+        <div class="eco-card animate-on-scroll">
+            <img src="https://media.base44.com/images/public/69da77198f056ea62ca97488/f6c9c4cc2_generated_2a6be401.png" alt="Entertainment">
+            <div class="eco-overlay"></div>
+            <div class="eco-content">
+                <div class="glass-box">
+                    <h3>Entertainment</h3>
+                    <p>World-class casinos and lounge bars that electrify the night.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="eco-card animate-on-scroll">
+            <img src="https://media.base44.com/images/public/69da77198f056ea62ca97488/7ba5741c0_generated_cc79af18.png" alt="Wellness">
+            <div class="eco-overlay"></div>
+            <div class="eco-content">
+                <div class="glass-box">
+                    <h3>Wellness</h3>
+                    <p>Panoramic spas and infinity pools suspended between sea and sky.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="eco-card animate-on-scroll">
+            <img src="https://media.base44.com/images/public/69da77198f056ea62ca97488/2d2504aec_generated_03b10875.png" alt="Business">
+            <div class="eco-overlay"></div>
+            <div class="eco-content">
+                <div class="glass-box">
+                    <h3>Business</h3>
+                    <p>Ultra-modern co-working spaces designed for the global entrepreneur.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="eco-card animate-on-scroll">
+            <img src="https://media.base44.com/images/public/69da77198f056ea62ca97488/d2a9b5002_generated_02e3f23c.png" alt="Management">
+            <div class="eco-overlay"></div>
+            <div class="eco-content">
+                <div class="glass-box">
+                    <h3>Management</h3>
+                    <p>Our 24/7 hotel-style management team handles everything for you.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="investor-dashboard">
+    <div class="dashboard-header animate-on-scroll">
+        <span class="card-subtitle">INVESTMENT CONFIGURATOR</span>
+        <h2 class="card-title">THE INVESTOR'S <br><span class="blue-text">DASHBOARD</span></h2>
+    </div>
+
+    <div class="dashboard-card animate-on-scroll">
+        <div class="input-group">
+            <label class="input-label">I AM LOOKING TO INVEST...</label>
+            <div class="amount-display" id="investmentAmount">$150K</div>
+            <div class="slider-container">
+                <input type="range" id="investSlider" min="0" max="100" value="25" class="custom-slider">
+                <div class="slider-labels">
+                    <span>$50K</span>
+                    <span>$150K</span>
+                    <span>$300K</span>
+                    <span>$500K</span>
+                    <span>$1M+</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="yield-box">
+            <div class="yield-info">
+                <span class="yield-label">PROJECTED YEARLY YIELD</span>
+                <div class="yield-value" id="projectedYield">$18K</div>
+            </div>
+            <div class="yield-stats">
+                <span class="yield-label">AVG. ROI</span>
+                <div class="roi-value">12%</div>
+            </div>
+        </div>
+
+        <div class="goals-group">
+    <label class="input-label">MY PRIMARY GOAL IS...</label>
+    <div class="goals-grid">
+        <button class="goal-btn active" data-goal="passive">
+            Passive Income
+        </button>
+        <button class="goal-btn" data-goal="vacation">
+            Vacation Home
+        </button>
+        <button class="goal-btn" data-goal="capital">
+            Capital Growth
+        </button>
+    </div>
+</div>
+        <button class="cta-btn-modern" id="openModal">
+            GENERATE MY INVESTMENT PLAN 
+            <svg class="send-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/>
+            </svg>
+        </button>
+    </div>
+</section>
+
+<div class="modal-overlay" id="modalOverlay">
+    <div class="modal-card">
+        <button class="modal-close" id="closeModal">&times;</button>
+        
+        <div id="modalStep1">
+            <div class="modal-icon">📈</div>
+            <h3>Unlock Your Plan</h3>
+            <p>Enter your details and our investment team will prepare a personalized portfolio strategy.</p>
+            <div class="form-group">
+                <label>EMAIL</label>
+                <input type="email" id="investorEmail" placeholder="investor@example.com">
+            </div>
+            <div class="form-group">
+                <label>WHATSAPP (OPTIONAL)</label>
+                <input type="tel" id="investorTel" placeholder="+995 XXX XXX XXX">
+            </div>
+            <button class="modal-btn-send disabled" id="submitInvest" disabled>SEND MY PLAN</button>
+        </div>
+
+        <div id="modalStepSuccess" class="hidden">
+            <div class="modal-icon-success">✓</div>
+            <h3>Plan Requested</h3>
+            <p>Our team will reach out within 24 hours.</p>
+            <button class="modal-btn-close" id="finalClose">CLOSE</button>
+        </div>
+    </div>
+</div>
+
+<footer class="footer">
+    <div class="footer-container">
+        <div class="footer-main">
+            <div class="footer-brand">
+                <span class="footer-logo">ORBI <span>GROUP</span></span>
+                <p class="footer-tagline">
+                    Dominating the skyline of Batumi, Georgia. <br>
+                    The Black Sea's premier investment destination.
+                </p>
+            </div>
+
+            <div class="footer-links-group">
+                <div class="footer-column">
+                    <h4>NAVIGATE</h4>
+                    <nav>
+                        <a href="index.html">The Vision</a>
+                        <a href="asset.html">The Asset</a>
+                    </nav>
+                </div>
+                <div class="footer-column">
+                    <h4>CONTACT</h4>
+                    <div class="contact-info">
+                        <span>invest@orbigroup.ge</span>
+                        <span>Batumi, Georgia</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <span class="copyright">© 2026 ORBI GROUP. ALL RIGHTS RESERVED.</span>
+            <div class="footer-line"></div>
+            <span class="location">BATUMI · GEORGIA · BLACK SEA COAST</span>
+        </div>
+    </div>
+</footer>
+
+        </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
