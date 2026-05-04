@@ -1,0 +1,11 @@
+const mongoose = require('mongoose');
+
+const LeadSchema = new mongoose.Schema({
+    email: { type: String, required: true },
+    whatsapp: String,
+    amount: String,
+    goal: String,
+    date: { type: Date, default: Date.now }
+});
+
+module.exports = mongoose.model('Lead', LeadSchema);
