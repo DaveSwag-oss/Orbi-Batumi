@@ -238,7 +238,7 @@ submitInvestBtn.addEventListener('click', async () => {
     };
 
     try {
-        const response = await fetch('http://localhost:5000/api/invest-plan', {
+        const response = await fetch('/api/invest-plan', {
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
             body: JSON.stringify(data)
@@ -247,9 +247,12 @@ submitInvestBtn.addEventListener('click', async () => {
         if (response.ok) {
             document.getElementById('modalStep1').classList.add('hidden');
             document.getElementById('modalStepSuccess').classList.remove('hidden');
+        } else {
+            const errorData = await response.json();
+            alert('Ошибка: ' + (errorData.message || 'Что-то пошло не так'));
         }
     } catch (error) {
-        alert('Server error. Please try again later.');
+        console.error('Fetch error:', error);
+        alert('Ошибка соединения с сервером.');
     }
-
 });
