@@ -4,13 +4,24 @@ const cors = require('cors');
 const session = require('express-session');
 const passport = require('./config/passport');
 const path = require('path');
+const validator = require('validator');
+const helmet = require('helmet');
 require('dotenv').config();
+
+const rateLimit = require('express-rate-limit');
+
+const formLimiter = rateLimit({
+    windowMs: 60 * 1000,
+    max: 5,
+    message: { success: false, message: 'Too many requests' }
+});
 
 const app = express();
 const PORT = process.env.PORT || 5000;
 
 app.use(cors());
 app.use(express.json());
+app.use(helmet());
 app.use(session({
     secret: process.env.SESSION_SECRET || 'orbi-secret',
     resave: false,
@@ -49,12 +60,12 @@ app.get('/asset', require('./middleware/auth').isAuth, (req, res) => {
     res.sendFile(path.join(__dirname, '../client/asset.html'));
 });
 
-app.post('/api/invest-plan', async (req, res) => {
+app.post('/api/invest-plan', formLimiter, async (req, res) => {
     try {
         const { email } = req.body;
-        if (!email) {
-            return res.status(400).json({ success: false, message: 'Email is required' });
-        }
+        if (!email || !validator.isEmail(email)) {
+    return res.status(400).json({ success: false, message: 'Invalid email' });
+    }
 
         const newLead = new Lead(req.body);
         await newLead.save();

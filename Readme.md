@@ -44,7 +44,7 @@ Orbi batumi/
 
 ### 1. Clone the repository
 
-git clone https://github.com/YOUR_USERNAME/orbi-batumi.git
+git clone https://github.com/DaveSwag-oss/orbi-batumi.git
 cd orbi-batumi
 
 ### 2. Backend Setup
